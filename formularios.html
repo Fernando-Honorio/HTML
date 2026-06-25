@@ -1,0 +1,24 @@
+<!--Formulario-->
+
+<form action="" method="get">
+    <!--O atributo action especifica a URL onde os dados do formulário serão enviados-->
+    <!--O atributo method especifica o método de envio dos dados (GET ou POST)-->
+    <h1>Digite o seu endereço:</h1>
+    <label>
+        Rua:
+        <input type="text" name="rua" autocomplete="street-address">
+    </label>
+    <!--O atributo autocomplete ajuda o navegador a preencher automaticamente os campos com base no histórico do usuário-->
+    <!--O atributo name é usado para identificar o campo no servidor-->
+    <!--O atributo type é usado para especificar o tipo de entrada-->
+    <label>
+        Número:
+        <input type="number" name="numero">
+    </label>
+
+    <button type="reset">Limpar dados</button><!--O atributo type="reset" é usado para criar um botão que limpa os dados do formulário-->
+    <button type="submit">Enviar dados</button>
+    <!--O atributo type="submit" é usado para criar um botão que envia os dados do formulário-->
+
+</form> <!--A tag </form> fecha o formulário-->
+
